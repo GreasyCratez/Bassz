@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "bassz",
+  "kind": "instrument",
+  "style": "physical-modeling",
+  "family": "Synth",
+  "tags": [
+    "bass",
+    "sequencer",
+    "amp-sim",
+    "strings",
+    "waveguide",
+    "groovebox"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

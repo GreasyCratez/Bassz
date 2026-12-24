@@ -1,0 +1,20 @@
+{
+  "id": "bassz",
+  "name": "Bassz",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Bassz",
+  "kind": "instrument",
+  "license": "MIT",
+  "summary": "Electric bass with its amplifier. Physically modelled strings (no samples) that hit their frets; fingers, pick, slap, thumb or tapping; a groove sequencer, a walking-bass player, a touch neck, movable pickups, ten amps, twenty cabinets and 43 programs.",
+  "style": "physical-modeling",
+  "tags": [
+    "bass",
+    "sequencer",
+    "amp-sim",
+    "strings",
+    "waveguide",
+    "groovebox"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Bassz/v0.2.0/docs/screenshots/bassz.png"
+}

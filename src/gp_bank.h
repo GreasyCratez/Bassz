@@ -1,0 +1,52 @@
+// Written by tools/bank.py: do not edit.
+#pragma once
+#include "gp_params.h"
+namespace gp {
+struct BankValue { int id; float value; };
+struct BankProgram { const char* name; int count; BankValue values[16]; };
+static const BankProgram factoryBank[] = {
+    {"Ash And Maple", 3, {{kgroove, 0}, {kprog, 0}, {kvolume, -5.9f}}},
+    {"Basement Hits", 10, {{kgroove, 2}, {kstrings, 1}, {ktone, 28}, {kamp, 0}, {kcab, 1}, {kpalm, 22}, {kkey, 3}, {kprog, 8}, {kpluckpos, 68}, {kvolume, -6}}},
+    {"Thumb Funk", 16, {{kgroove, 5}, {khand, 2}, {ktone, 92}, {kgain, 34}, {kkey, 4}, {kprog, 14}, {kcomp, 55}, {kmiddle, 40}, {kplow, 2}, {kphigh, 3}, {kclean, 35}, {kpickup, 2}, {kbalance, 10}, {kamp, 3}, {kcab, 2}, {kvolume, -0.5f}}},
+    {"Double Thumb", 16, {{kgroove, 6}, {khand, 2}, {ktone, 95}, {kgain, 30}, {kkey, 4}, {kprog, 22}, {kcomp, 60}, {kmiddle, 35}, {kphigh, 4}, {kclean, 45}, {kaction, 38}, {kpickup, 2}, {kbalance, 10}, {kamp, 3}, {kcab, 2}, {kvolume, -0.4f}}},
+    {"Disco Octaves", 10, {{kgroove, 3}, {khand, 1}, {kpalm, 24}, {kamp, 3}, {kcab, 2}, {kgain, 36}, {kkey, 9}, {kprog, 10}, {ktone, 74}, {kvolume, -1.2f}}},
+    {"Finger Funk", 11, {{kgroove, 4}, {kpickup, 1}, {kbalance, 88}, {ktone, 78}, {kamp, 3}, {kcab, 2}, {kgrowl, 62}, {kkey, 10}, {kprog, 14}, {kghosts, 72}, {kvolume, -3.8f}}},
+    {"Pick Rock", 10, {{kgroove, 10}, {khand, 1}, {kamp, 1}, {kcab, 0}, {kgain, 62}, {ktone, 88}, {kkey, 9}, {kprog, 9}, {kgrowl, 60}, {kvolume, -8.2f}}},
+    {"Punk Downstrokes", 10, {{kgroove, 1}, {khand, 1}, {kamp, 4}, {kcab, 5}, {kgain, 70}, {ktone, 92}, {kkey, 4}, {kprog, 15}, {kpluckpos, 34}, {kvolume, -7.5f}}},
+    {"Iron Gallop", 12, {{kgroove, 11}, {ksoft, 20}, {ktone, 95}, {kamp, 4}, {kcab, 0}, {kgain, 54}, {kaction, 32}, {kgrowl, 75}, {kkey, 4}, {kprog, 15}, {kmiddle, 62}, {kvolume, -7.5f}}},
+    {"One Drop", 10, {{kgroove, 7}, {khand, 3}, {kstrings, 1}, {ktone, 8}, {kamp, 0}, {kcab, 3}, {kkey, 9}, {kprog, 10}, {kthump, 66}, {kvolume, -8.9f}}},
+    {"Sound System", 12, {{kgroove, 8}, {khand, 3}, {ktone, 4}, {kamp, 5}, {kcab, 3}, {kkey, 7}, {kprog, 10}, {kplow, 3}, {kthump, 72}, {kpalm, 30}, {ksustain, 60}, {kvolume, -9.4f}}},
+    {"Neo Soul", 13, {{kgroove, 15}, {kpickup, 5}, {kbalance, 40}, {ktone, 44}, {kamp, 5}, {kcab, 7}, {kkey, 3}, {kprog, 6}, {kswing, 22}, {klay, 12}, {kstrings, 2}, {kclean, 40}, {kvolume, 0.5f}}},
+    {"Boom Bap Crate", 13, {{kgroove, 14}, {khand, 3}, {ktone, 14}, {kstrings, 1}, {kage, 70}, {kamp, 2}, {kcab, 1}, {kgain, 56}, {kkey, 2}, {kprog, 7}, {kswing, 30}, {klay, 16}, {kvolume, -6.7f}}},
+    {"Trap Slide Eight", 14, {{kgroove, 13}, {khand, 3}, {kstrings, 9}, {ksustain, 100}, {ktone, 60}, {kamp, 6}, {kcab, 4}, {kgain, 62}, {ktuning, 4}, {kkey, 0}, {kprog, 16}, {kglide, 65}, {koctave, -1}, {kvolume, -5}}},
+    {"House Offbeat", 10, {{kgroove, 18}, {kpickup, 3}, {ktone, 52}, {kamp, 5}, {kcab, 4}, {kkey, 5}, {kprog, 10}, {kpalm, 35}, {kcomp, 60}, {kvolume, -5.1f}}},
+    {"Afro Skip", 11, {{kgroove, 16}, {kpickup, 1}, {kbalance, 60}, {ktone, 66}, {kpalm, 28}, {kamp, 3}, {kcab, 2}, {kkey, 7}, {kprog, 3}, {kghosts, 75}, {kvolume, -1.9f}}},
+    {"Boogie Down", 8, {{kgroove, 19}, {kamp, 2}, {kcab, 6}, {kgain, 60}, {ktone, 70}, {kkey, 9}, {kprog, 18}, {kvolume, -7.2f}}},
+    {"Honky Two", 11, {{kgroove, 20}, {khand, 1}, {kpalm, 38}, {kpickup, 6}, {ktone, 62}, {kamp, 2}, {kcab, 1}, {kkey, 0}, {kprog, 3}, {ksoft, 60}, {kvolume, -6.2f}}},
+    {"Chorus Line Eights", 12, {{kgroove, 21}, {khand, 1}, {kpalm, 52}, {kpickup, 4}, {kbalance, 55}, {ktone, 76}, {kamp, 5}, {kcab, 17}, {kkey, 11}, {kprog, 1}, {kwild, 62}, {kvolume, 0.2f}}},
+    {"Electric Walk", 11, {{kplay, 2}, {kwstyle, 1}, {kstrings, 1}, {ktone, 32}, {kamp, 0}, {kcab, 1}, {kkey, 5}, {kprog, 19}, {ksong, 1}, {kswing, 45}, {kvolume, -8}}},
+    {"Fusion Fretless", 16, {{kplay, 2}, {kwstyle, 7}, {kfretless, 1}, {kpickup, 1}, {kbalance, 92}, {ktone, 70}, {kgrowl, 80}, {kamp, 5}, {kcab, 7}, {kkey, 0}, {kprog, 23}, {ksong, 1}, {kclean, 50}, {kvib, 18}, {ksoft, 62}, {kvolume, -0.1f}}},
+    {"Finger Bass", 2, {{kplay, 0}, {kvolume, -5.7f}}},
+    {"Flat Thump", 8, {{kplay, 0}, {khand, 3}, {kstrings, 1}, {ktone, 16}, {kamp, 0}, {kcab, 1}, {kpalm, 16}, {kvolume, -5.8f}}},
+    {"Singing Fretless", 15, {{kplay, 0}, {kfretless, 1}, {kpickup, 1}, {kbalance, 95}, {ktone, 68}, {kgrowl, 85}, {kaction, 42}, {kamp, 5}, {kcab, 7}, {kclean, 55}, {kvib, 24}, {kfingering, 3}, {kglide, 30}, {kcomp, 50}, {kvolume, 0}}},
+    {"Bright Slap", 14, {{kplay, 0}, {khand, 2}, {ktone, 95}, {kgain, 30}, {kcomp, 58}, {kphigh, 4}, {kplow, 3}, {kmiddle, 34}, {kclean, 45}, {kpickup, 2}, {kbalance, 10}, {kamp, 3}, {kcab, 2}, {kvolume, 0}}},
+    {"Glass Tapping", 12, {{kplay, 0}, {khand, 4}, {kfingering, 0}, {kpickup, 5}, {kbalance, 45}, {ktone, 88}, {kamp, 5}, {kcab, 2}, {koctave, 0}, {kcomp, 62}, {kclean, 60}, {kvolume, 3.7f}}},
+    {"Straight Wire", 5, {{kplay, 0}, {kampon, 0}, {ktone, 74}, {kcomp, 30}, {kvolume, -2}}},
+    {"Big Iron", 8, {{kplay, 0}, {khand, 1}, {kamp, 1}, {kcab, 0}, {kgain, 72}, {ktone, 90}, {kgrowl, 66}, {kvolume, -8.3f}}},
+    {"Growler", 10, {{kplay, 0}, {kpickup, 1}, {kbalance, 100}, {ktone, 90}, {kamp, 6}, {kcab, 6}, {kgain, 72}, {kgrowl, 82}, {kaction, 36}, {kvolume, -4.3f}}},
+    {"Hollow Violin", 11, {{kplay, 0}, {khand, 1}, {kstrings, 1}, {kpickup, 4}, {kbalance, 8}, {ktone, 46}, {kamp, 7}, {kcab, 5}, {kpalm, 30}, {ksoft, 66}, {kvolume, 0.2f}}},
+    {"Eight Foot Chords", 12, {{kplay, 0}, {kfingering, 0}, {ktuning, 8}, {koctave, 0}, {kpickup, 6}, {kbalance, 50}, {ktone, 80}, {kamp, 5}, {kcab, 17}, {kair, 30}, {ksustain, 80}, {kvolume, 0.9f}}},
+    {"Low B Doom", 10, {{kplay, 0}, {ktuning, 3}, {khand, 1}, {kpickup, 3}, {ktone, 90}, {kamp, 9}, {kcab, 0}, {kgain, 78}, {ksustain, 85}, {kvolume, -4.1f}}},
+    {"Woolly", 7, {{kplay, 0}, {kamp, 9}, {kcab, 0}, {kgain, 66}, {ktone, 80}, {kclean, 35}, {kvolume, -3.4f}}},
+    {"Endless E", 10, {{kplay, 0}, {kdrone, 78}, {ksustain, 90}, {kamp, 1}, {kcab, 2}, {kgain, 60}, {kfingering, 3}, {kglide, 48}, {ktone, 70}, {kvolume, -7.9f}}},
+    {"Club Next Door", 8, {{kgroove, 18}, {kamp, 5}, {kcab, 11}, {kkey, 5}, {kprog, 10}, {kwild, 70}, {kpickup, 3}, {kvolume, -16.5f}}},
+    {"Car Trunk", 10, {{kgroove, 13}, {khand, 3}, {kamp, 6}, {kcab, 10}, {ktuning, 1}, {kkey, 2}, {kprog, 16}, {kwild, 60}, {ksustain, 90}, {kvolume, -8}}},
+    {"Shipping Tube", 8, {{kgroove, 16}, {kamp, 2}, {kcab, 12}, {kkey, 4}, {kprog, 14}, {kwild, 75}, {ktone, 80}, {kvolume, -8}}},
+    {"Pocket Radio", 7, {{kgroove, 2}, {kamp, 7}, {kcab, 15}, {kkey, 0}, {kprog, 2}, {kwild, 45}, {kvolume, -2.7f}}},
+    {"Fish Tank", 9, {{kgroove, 23}, {kamp, 5}, {kcab, 16}, {kkey, 2}, {kprog, 16}, {kwild, 70}, {ksustain, 90}, {ktone, 80}, {kvolume, -6.6f}}},
+    {"Toy Robot", 9, {{kgroove, 3}, {khand, 1}, {kamp, 8}, {kcab, 19}, {kkey, 9}, {kprog, 10}, {kwild, 60}, {koctave, 0}, {kvolume, -5.6f}}},
+    {"Dying Battery", 6, {{kplay, 0}, {kamp, 8}, {kcab, 18}, {kgain, 66}, {ktone, 70}, {kvolume, -5.4f}}},
+    {"Piano Wire", 9, {{kplay, 0}, {kstrings, 8}, {kstiff, 70}, {khand, 4}, {kampon, 0}, {ksustain, 85}, {ktone, 95}, {koctave, 0}, {kvolume, -2.5f}}},
+    {"Rubber Band", 10, {{kplay, 0}, {kstrings, 9}, {khand, 1}, {kaction, 20}, {kgrowl, 90}, {kamp, 7}, {kcab, 8}, {kfingering, 3}, {kglide, 22}, {kvolume, 4}}},
+};
+}
