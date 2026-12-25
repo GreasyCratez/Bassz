@@ -48,7 +48,7 @@ Playing by hand (GROOVE OFF, or **Play** on *Notes*): double stops, one note, ha
 
 ## Status (honest)
 
-- **0.2.0, first public release** (2026-12-23). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
+- **0.2.1** (2026-12-25). Tested on an MPC Key 61 with MPC OS 3.11. Not tried on a 64-bit (Gen2) MPC.
 - The programs were written from how the engine works and levelled by measurement.
 - Tests (`tests/`): tuning, silence after loading, the groove button, a touch on the drawn neck plays the string and fret under it, grooves and walking lines on the beat at any block size, every program sounds, stays in range and ends, random
   use at 44.1 / 48 / 96 kHz with blocks of 1 to 512, no memory allocation while playing. Host simulator: no failures.
@@ -81,6 +81,7 @@ The `gz_*` and `bz_*` files are shared by the guitars and basses. MIT, copyright
 
 ## Changes
 
+- **0.2.1** (2026-12-25): fixes a high whistle (a G, about 392 Hz) that could build up in the Air room while you play, and the chord list of the KEYS buttons shows its names on screen again (it was blank).
 - **0.2.0** (2026-12-23): first public release; big strings on PLAY, the KNOBS page, the GROOVE ON / OFF button and the KEYS buttons.
 
 ## Contact

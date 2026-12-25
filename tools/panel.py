@@ -12,7 +12,7 @@ import gz_contract as C  # noqa: E402
 import bz_bass_panel as BP  # noqa: E402
 from gz_contract import add, choice, col, page, params, pages, whole  # noqa: E402,F401
 
-NAME, VERSION, UID = "Bassz", "0.2.0", "Bssz"
+NAME, VERSION, UID = "Bassz", "0.2.1", "Bssz"
 DESCRIPTION = (
     "Electric bass with the amplifier attached. Physically modelled strings (no samples) that really hit their frets, so a hard "
     "pluck clanks, a slap cracks and a fretless neck sings; fingers, pick, slap and pop, thumb or tapping; a groove sequencer that "
